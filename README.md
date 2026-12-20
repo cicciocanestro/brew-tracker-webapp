@@ -2,6 +2,8 @@
 
 Una web app full-stack che replica l'output dello script [`brew-new-tracker-v2.sh`](https://github.com/cicciocanestro/brew-new-tracker), mostrando le formule, i cask e i font aggiunti di recente a Homebrew.
 
+**Demo online:** https://brew-tracker-5ace.onrender.com/
+
 ## Requisiti
 
 - Node.js 18+ (per `fetch` nativo)
